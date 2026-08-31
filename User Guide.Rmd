@@ -1,0 +1,20 @@
+---
+title: "User Guide"
+author: "BUTTERCREAME LATTE"
+date: "`r Sys.Date()`"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Markdown
+# Application Operating Manual
+# Welcome to the Statistical Analysis Dashboard! Follow these instructions to operate the app:
+
+# Data Input: Upload a CSV or XLSX file to unlock all analytical modules.
+# Descriptive Stats: Choose variables to inspect central tendency, dispersion, or frequency counts.
+# Visualization: Generate interactive plots (Histogram, Density, Bar, Pie, Line, Box Plot, Dot Plot) with dynamic settings.
+# Hypothesis Tests: Run automated inferential tests by toggling between sample paradigms and test specifications.
+# Regression: Fit simple linear regression models to view coefficients, mathematical equations, and residual diagnostic plots.
